@@ -12,7 +12,7 @@
 | embedding size     | 2048       | 1024        | 768         |
 | number of tokens   | 32000      | 50256       | 50256       |
 |                    |            |             |             |
-| **vision encoder** | NFNet-F6   | CLIP ViT-L  | CLIP ViT-L  |
+| **vision encoder** | NFNet-F6   | CLIP ViT-L/14  | CLIP ViT-L/14  |
 | output shape       |     ?      | 257 x 1024  | 257 x 1024  |
 |                    |            |             |             |
 | **resampler**      |            |             |             |
