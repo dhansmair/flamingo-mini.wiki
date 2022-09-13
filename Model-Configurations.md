@@ -1,8 +1,7 @@
-# Model Configurations
 
-## flamingo-mini ##
+# flamingo-mini #
 TODO
 
 
-## flamingo-tiny ##
+# flamingo-tiny #
 TODO
