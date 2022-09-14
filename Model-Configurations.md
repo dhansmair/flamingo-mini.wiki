@@ -13,6 +13,7 @@
 | number of tokens   | 32000      | 50256       | 50256       |
 |                    |            |             |             |
 | **vision encoder** | NFNet-F6   | CLIP ViT-L/14  | CLIP ViT-L/14  |
+| # params           | 435M       | 303M        | 303M        |
 | output shape       |     ?      | 257 x 1024  | 257 x 1024  |
 |                    |            |             |             |
 | **resampler**      |            |             |             |
