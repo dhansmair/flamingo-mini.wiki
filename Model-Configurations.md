@@ -19,7 +19,7 @@ The parameters for Flamingo-3B were extracted from the paper: https://storage.go
 | # params           | 435M       | 303M        | 303M        |
 | output shape       | ? x 1536   | 257 x 1024  | 257 x 1024  |
 |                    |            |             |             |
-| **resampler**      |            |             |             |
+| **perceiver resampler**      |            |             |             |
 | # params           |            |             |             |
 | # heads            | 16         | 16          | 8           |
 | # layers           | 6          | 6           | 6           |
@@ -28,7 +28,7 @@ The parameters for Flamingo-3B were extracted from the paper: https://storage.go
 | # latents          | 64         | 64          | 64          |
 | activation function | Sq. ReLU  | Sq. ReLU    | Sq. ReLU    |
 |                    |            |             |             |
-| **xattn dense**    |            |             |             |  
+| **gated cross-attention**    |            |             |             |  
 | # params           | 1.4B       |             |             |
 | # heads            | 16         | 16          | 8           |
 | # layers (freq)    | 24 (every) | 24 (every)  | 12 (every)  |
@@ -38,8 +38,10 @@ The parameters for Flamingo-3B were extracted from the paper: https://storage.go
 
 
 # flamingo-mini #
-TODO
+- weights: https://huggingface.co/dhansmair/flamingo-mini
+- demo: https://huggingface.co/spaces/dhansmair/flamingo-mini-cap
 
 
 # flamingo-tiny #
-TODO
+- weights: https://huggingface.co/dhansmair/flamingo-mini
+- demo: https://huggingface.co/spaces/dhansmair/flamingo-tiny-cap
