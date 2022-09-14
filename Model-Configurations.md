@@ -1,5 +1,8 @@
 
 # Overview #
+A comparison of model sizes, comparing the smallest Flamingo model, Flamingo-3B, to the architectures that were trained on Conceptual Captions and are named `flamingo-mini` and `flamingo-tiny`.
+The parameters for Flamingo-3B were extracted from the paper: https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/tackling-multiple-tasks-with-a-single-visual-language-model/flamingo.pdf
+
 
 |                    | flamingo 3B | flamingo-mini (ours) | flamingo-tiny (ours) | |
 | ---                | ---        | ---         | ---         | --- | 
@@ -14,7 +17,7 @@
 |                    |            |             |             |
 | **vision encoder** | NFNet-F6   | CLIP ViT-L/14  | CLIP ViT-L/14  |
 | # params           | 435M       | 303M        | 303M        |
-| output shape       |     ?      | 257 x 1024  | 257 x 1024  |
+| output shape       | ? x 1536   | 257 x 1024  | 257 x 1024  |
 |                    |            |             |             |
 | **resampler**      |            |             |             |
 | # params           |            |             |             |
@@ -26,7 +29,7 @@
 | activation function | Sq. ReLU  | Sq. ReLU    | Sq. ReLU    |
 |                    |            |             |             |
 | **xattn dense**    |            |             |             |  
-| # params           |            |             |             |
+| # params           | 1.4B       |             |             |
 | # heads            | 16         | 16          | 8           |
 | # layers (freq)    | 24 (every) | 24 (every)  | 12 (every)  |
 | hidden size        | 2048       | 1024        | 768         | = LM embedding size
