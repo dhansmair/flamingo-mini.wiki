@@ -36,6 +36,7 @@ The parameters for Flamingo-3B were extracted from the paper: https://storage.go
 | KV size            | 128        | 128         | 64          |
 | activation function | Sq. ReLU  | Sq. ReLU    | Sq. ReLU    |
 
+From the Flamingo paper:  
 ![image](https://user-images.githubusercontent.com/21751746/190656083-2f5d0d31-ccbb-4cb6-96d6-54f0315ad21c.png)
 
 # flamingo-mini #
