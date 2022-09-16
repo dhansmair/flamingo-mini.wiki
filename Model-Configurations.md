@@ -29,7 +29,7 @@ The parameters for Flamingo-3B were extracted from the paper: https://storage.go
 | activation function | Sq. ReLU  | Sq. ReLU    | Sq. ReLU    |
 |                    |            |             |             |
 | **gated cross-attention**    |            |             |             |  
-| # params           | 1.4B       |             |             |
+| # params           | 1.2B       |             |             |
 | # heads            | 16         | 16          | 8           |
 | # layers (freq)    | 24 (every) | 24 (every)  | 12 (every)  |
 | hidden size        | 2048       | 1024        | 768         | = LM embedding size
