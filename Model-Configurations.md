@@ -20,7 +20,7 @@ The parameters for Flamingo-3B were extracted from the paper: https://storage.go
 | output shape       | ? x 1536   | 257 x 1024  | 257 x 1024  |
 |                    |            |             |             |
 | **perceiver resampler**      |            |             |             |
-| # params           |            |             |             |
+| # params           | 194M       | 101M        | 63M         |
 | # heads            | 16         | 16          | 8           |
 | # layers           | 6          | 6           | 6           |
 | hidden size        | 1536       | 1024        | 1024        | = Vision encoder hidden size
@@ -36,6 +36,7 @@ The parameters for Flamingo-3B were extracted from the paper: https://storage.go
 | KV size            | 128        | 128         | 64          |
 | activation function | Sq. ReLU  | Sq. ReLU    | Sq. ReLU    |
 
+![image](https://user-images.githubusercontent.com/21751746/190656083-2f5d0d31-ccbb-4cb6-96d6-54f0315ad21c.png)
 
 # flamingo-mini #
 - weights: https://huggingface.co/dhansmair/flamingo-mini
